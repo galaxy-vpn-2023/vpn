@@ -1,1 +1,1 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.162.152.22:19999#🇫🇷 Paris
+vless://c0f5dd4d-8277-4eef-b27d-b211b57676f5@104.18.125.108:443?encryption=none&type=grpc&serviceName=379cd04d96e32feabac5ed197fa65d7b&security=tls&sni=a1009.o7c4pzv.com&fp=chrome#🇫🇷 Paris
