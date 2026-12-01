@@ -1,1 +1,1 @@
-vless://7fd0e817-7b9c-4d12-9a24-18853c2ad35c@208.76.223.30:40118?security=reality&encryption=none&pbk=NpgXDQ6jl_HGPdHAHFeiBl5Ym7bywxmw_EYovmFjVQs&headerType=none&fp=firefox&type=tcp&sni=aparat.com&sid=6115f6a9eb8467c6#🇪🇸 Madrid
+hy2://6345ee32-7b62-4584-902d-07cfe588a02e@es2b.h1cloud.club:25232/?insecure=1&sni=03e488t.es9.h1clayd.click#🇪🇸 Madrid
