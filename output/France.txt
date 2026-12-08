@@ -1,2 +1,3 @@
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.22:19999#🇫🇷 Paris
 hysteria2://k2y7esks2d8om6bf@130.49.179.132:443?sni=130.49.179.132&obfs=salamander&security=tls&obfs-password=dh3z8n838utg9hi7&insecure=0#🇫🇷 Paris
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@35.181.166.40:443?insecure=1&sni=vpn-fr-002.fastervpn.world#🇫🇷 Paris
