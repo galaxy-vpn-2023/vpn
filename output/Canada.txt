@@ -1,5 +1,7 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiZWw3dnhjbzZlNzQyazl5@15.235.121.109:8080#🇨🇦 Beauharnois
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@184.107.106.77:8388#🇨🇦 Montreal
-vless://54e63e71-e69e-4955-ad51-20b8dcb23587@66.70.179.198:2053?encryption=none&pbk=M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU&security=reality&sid=d9706edfd06bbdd1&sni=www.google.com&type=tcp#🇨🇦 Montreal
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpncHczY2hiaTFicXVjZTBz@54.39.96.233:8080#🇨🇦 Beauharnois
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpncHczY2hiaTFicXVjZTBz@54.39.96.233:8080#🇨🇦 Montreal
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiZWw3dnhjbzZlNzQyazl5@15.235.121.109:8080#🇨🇦 Montreal
 vmess://ewogICJhZGQiOiAiMjMuMTYyLjIwMC4xOTgiLAogICJhaWQiOiAiMCIsCiAgImhvc3QiOiAiIiwKICAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwKICAibmV0IjogInRjcCIsCiAgInBhdGgiOiAiIiwKICAicG9ydCI6ICIxODAwMCIsCiAgInBzIjogIvCfh6jwn4emIFRvcm9udG8iLAogICJzY3kiOiAiYXV0byIsCiAgInNuaSI6ICIiLAogICJ0bHMiOiAiIiwKICAidHlwZSI6ICJub25lIiwKICAidiI6ICIyIgp9
-ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#🇨🇦 Montreal
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQbUNxSzk4V3FoU0M=@134.195.198.163:443#🇨🇦 Montreal
+vless://ca52e2b6-fb9f-4dac-b6dc-49da9923f251@209.200.246.148:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk&security=reality&sid=f98843107912e782&sni=www.cloudflare.com&type=raw#🇨🇦 Toronto
