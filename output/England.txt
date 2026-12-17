@@ -1,11 +1,10 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.202.215:19999?type=tcp#🇬🇧 City of London
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443#🇬🇧 Stretford
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#🇬🇧 Stretford
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.182:443#🇬🇧 Stretford
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#🇬🇧 Stretford
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.7:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none&host=cloudflare.com&path=/#🇬🇧 City of London
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.191:19999#🇬🇧 London
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@161.123.241.15:19999#🇬🇧 Woodplumpton
-vless://41ec94ff-d613-43e7-8dbd-ecafa037e74a@5.104.74.56:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=forum-nl3-p1.ovchinkasp.ru&pbk=puUw2FjD9eKsQ03-2VUlZFVIfUHMdyC3DJfY-F9GqUk&sid=6ae2164ee00388c7&fp=firefox#🇬🇧 London
-vless://41ec94ff-d613-43e7-8dbd-ecafa037e74a@5.104.74.56:8443?security=reality&encryption=none&pbk=puUw2FjD9eKsQ03-2VUlZFVIfUHMdyC3DJfY-F9GqUk&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=forum-nl3-p1.ovchinkasp.ru&sid=6ae2164ee00388c7#🇬🇧 London
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.64:19999#🇬🇧 London
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.7:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none&host=cloudflare.com&path=/#🇬🇧 City of London
 hysteria2://Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0@85.204.107.178:8080?insecure=1&sni=hopp-romania-new.roxa.org#🇬🇧 London
 hysteria2://Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0@85.204.107.181:8080?insecure=1&sni=hopp-romania-new.roxa.org#🇬🇧 London
