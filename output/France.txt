@@ -1,7 +1,7 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.134.35.71:19999#🇫🇷 Gravelines
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.137.99.183:19999#🇫🇷 Wattrelos
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206TUFZSTlHREFBWDd3UkE4bTN2QVlyWXNSUTViNWg2V0JlaDJsa0Vnek5GQT06clh6YWlUYzNFNUx4cm0xUi9CQS85empmalkzZ2U1TjhGL3RKYkEwU25SQT0=@185.199.71.118:555#🇫🇷 Paris
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.99:19999#🇫🇷 Paris
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpydndENlNUNTZYMElxQ1Z4aW5ra3o3@54.36.209.221:22#🇫🇷 Roubaix
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.134.35.106:19999#🇫🇷 Gravelines
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.149:19999#🇫🇷 Paris
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@35.181.166.40:443?insecure=1&sni=vpn-fr-002.fastervpn.world#🇫🇷 Paris
 hysteria2://frRpTvTxsCwm4vWGz88LMgoe@eu1.px.enzonic.com:21401?security=tls&obfs=salamander&obfs-password=HR2Dh9ApVDAaAUqv3LSGpSfG&insecure=0&sni=eu1.px.enzonic.com#🇫🇷 Roubaix
 hysteria2://frRpTvTxsCwm4vWGz88LMgoe@51.254.243.107:21401?security=tls&obfs=salamander&obfs-password=HR2Dh9ApVDAaAUqv3LSGpSfG&insecure=0&sni=eu1.px.enzonic.com#🇫🇷 Roubaix
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@35.181.166.40:443?insecure=1&sni=vpn-fr-002.fastervpn.world#🇫🇷 Paris
